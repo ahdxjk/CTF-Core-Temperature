@@ -2,6 +2,12 @@
 
 本文件夹整理了论文相关代码，供公开前检查和继续完善。当前版本尚不是可以完整复现论文全部表格的发布版。
 
+## Omius 结果与表 5 更正说明
+
+论文表 5 的 Omius 列有两行 MAE 对应错误。按受试者等权平均，**全历史 GRU 为 0.931 °C**，**采用 5 分钟抽稀训练的全历史 TCN 为 1.071 °C**。标准 TCN 仍为 **1.061 °C**。三个模型都已在 Omius 上评估。
+
+[分条件核验结果](experiments/omius_sparse_tcn/reference_summary.csv) · [更正说明与核验方法](experiments/omius_sparse_tcn/OMIUS_NOTE.md)
+
 ## 包含的内容
 
 - [Omius 稀疏 TCN 实验](experiments/omius_sparse_tcn/README.md)包含训练脚本、评估脚本和可供核对的汇总结果。

@@ -2,6 +2,12 @@
 
 Research code associated with a manuscript on causal five-phase analysis, non-invasive core-temperature estimation and direct multi-horizon forecasting. The four-member CTF combines MSCA-Net, HE-TCN, TabPFN and ExtraTrees; neural seed predictions are averaged within family and family predictions are equally weighted.
 
+## Omius results · Table 5 correction
+
+The Omius column of Table 5 in the manuscript placed two MAEs in the wrong rows. The verified participant-mean MAE is **0.931 °C for the full-history GRU** and **1.071 °C for the full-history TCN with five-minute thinning**. The standard TCN remains at **1.061 °C**. All three models were evaluated on Omius.
+
+[Verified results by condition](experiments/omius_sparse_tcn/reference_summary.csv) · [Correction and verification instructions](experiments/omius_sparse_tcn/OMIUS_NOTE.md)
+
 ## What is included
 
 - [Omius Sparse5 TCN](experiments/omius_sparse_tcn/README.md) includes the two-channel training and external scoring scripts and the aggregate reference results.
